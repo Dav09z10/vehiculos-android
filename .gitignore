@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+**/build/
+local.properties
+.idea/
+.DS_Store
+Thumbs.db
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Paquetes y reportes generados
+*.apk
+*.aab
+*.ap_
+*.class
+
+# Claves y configuraciones de firma: nunca subir credenciales
+*.jks
+*.keystore
+keystore.properties
+key.properties

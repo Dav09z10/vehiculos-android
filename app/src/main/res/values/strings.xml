@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vehículos - Consumo</string>
+
+    <!-- PANTALLA SPLASH -->
+    <string name="act_splash_titulo">VEHÍCULOS</string>
+    <string name="act_splash_subtitulo">CONSUMO DE COMBUSTIBLE</string>
+    <string name="act_splash_version">VERSIÓN: 1.0</string>
+    <string name="act_splash_derechos">© 2026</string>
+    <string name="act_splash_company">MY COMPANY DAV09Z10</string>
+
+    <!-- (LOGIN) -->
+    <string name="act_login_titulo">INGRESO AL SISTEMA</string>
+    <string name="act_login_usuario">LOGIN</string>
+    <string name="act_login_clave">CONTRASEÑA</string>
+    <string name="act_login_btn_ingresar">INGRESAR</string>
+    <string name="act_login_btn_limpiar">LIMPIAR</string>
+
+    <!-- MENÚ PRINCIPAL -->
+    <string name="act_main_titulo">MENÚ PRINCIPAL</string>
+    <string name="act_main_usuario">Usuario:</string>
+    <string name="act_main_btn_usuarios">USUARIOS</string>
+    <string name="act_main_btn_consumos">CONSUMOS</string>
+    <string name="act_main_btn_tanqueo">TANQUEO</string>
+    <string name="act_main_btn_salir">SALIR</string>
+
+    <!-- CATÁLOGO DE USUARIOS -->
+    <string name="act_usuarios_titulo">CATÁLOGO DE USUARIOS</string>
+    <string name="act_usuarios_nombres">NOMBRES</string>
+    <string name="act_usuarios_apellidos">APELLIDOS</string>
+    <string name="act_usuarios_login">LOGIN</string>
+    <string name="act_usuarios_clave">CONTRASEÑA</string>
+    <string name="act_usuarios_confirmar_clave">CONFIRMAR CONTRASEÑA</string>
+    <string name="act_usuarios_tipo">TIPO</string>
+    <string name="act_usuarios_btn_guardar">GUARDAR</string>
+    <string name="act_usuarios_btn_limpiar">LIMPIAR</string>
+    <string name="act_usuarios_btn_salir">SALIR</string>
+
+    <!-- CATÁLOGO DE CONSUMO -->
+    <string name="act_consumo_titulo">CATÁLOGO DE CONSUMO</string>
+    <string name="act_consumo_marca">MARCA</string>
+    <string name="act_consumo_modelo">MODELO</string>
+    <string name="act_consumo_km_min">KM/GAL (MÍNIMO)</string>
+    <string name="act_consumo_km_max">KM/GAL (MÁXIMO)</string>
+    <string name="act_consumo_btn_guardar">GUARDAR</string>
+    <string name="act_consumo_btn_limpiar">LIMPIAR</string>
+    <string name="act_consumo_btn_salir">SALIR</string>
+
+    <!-- TANQUEO -->
+    <string name="act_tanqueo_titulo">TANQUEO</string>
+    <string name="act_tanqueo_km_anterior">KM TANQUEO ANTERIOR</string>
+    <string name="act_tanqueo_km_actual">KM TANQUEO ACTUAL</string>
+    <string name="act_tanqueo_km_recorridos">KM RECORRIDOS:</string>
+    <string name="act_tanqueo_resultado">RESULTADO:</string>
+    <string name="act_tanqueo_btn_calcular">CALCULAR</string>
+    <string name="act_tanqueo_btn_limpiar">LIMPIAR</string>
+    <string name="act_tanqueo_btn_salir">SALIR</string>
+
+    <!-- MENSAJES Y DIÁLOGOS -->
+    <string name="msg_error_campos_obligatorios">ERROR: Debe diligenciar todos los campos</string>
+    <string name="msg_error_login_clave">Usuario o clave incorrectos</string>
+    <string name="msg_error_seleccione_opcion">ERROR: seleccione una opción</string>
+    <string name="msg_error_acceso_denegado">Acceso denegado</string>
+    <string name="msg_usuario_guardado">USUARIO ALMACENADO EXITOSAMENTE!</string>
+    <string name="msg_consumo_guardado">CONSUMO ALMACENADO EXITOSAMENTE!</string>
+    <string name="msg_error_password_no_coincide">ERROR: la contraseña y su confirmación no coinciden</string>
+    <string name="msg_error_login_existe">ERROR: el login ya existe</string>
+    <string name="msg_error_porcentajes">Valores incorrectos: mínimo, máximo</string>
+    <string name="msg_error_km_actual_menor">ERROR: KM actual no puede ser menor al anterior</string>
+    <string name="msg_error_no_catalogo_consumos">ERROR: no existe catálogo de consumos</string>
+    <string name="msg_error_no_rango_marca_modelo">ERROR: no hay rango definido para esa marca/modelo</string>
+    <string name="msg_resultado_ok">VEHÍCULO EN BUEN ESTADO</string>
+    <string name="msg_resultado_mal">CONSUMO DE COMBUSTIBLE POR FUERA DEL RANGO, REALIZAR REVISIÓN TÉCNICO/MECÁNICA</string>
+    <string name="msg_bienvenida">Bienvenido(a)</string>
+
+    <string name="dlg_salir_titulo">Diálogo Emergente de Verificación</string>
+    <string name="dlg_salir_mensaje">¿Qué desea?, seleccione una opción</string>
+    <string name="dlg_salir_btn_salir">Salir de la APP</string>
+    <string name="dlg_salir_btn_quedarse">Quedarse dentro de la APP</string>
+
+    <!-- SPINNERS -->
+    <string-array name="opc_tipo_usuario">
+        <item>Seleccione una opción</item>
+        <item>Administrador</item>
+        <item>Regular</item>
+    </string-array>
+    <string-array name="opc_marcas">
+        <item>Seleccione una opción</item>
+        <item>Renault</item>
+        <item>Chevrolet</item>
+        <item>Toyota</item>
+        <item>Honda</item>
+        <item>Nissan</item>
+        <item>Kia</item>
+        <item>Hyundai</item>
+        <item>Volkswagen</item>
+        <item>Mazda</item>
+        <item>Ford</item>
+    </string-array>
+    <string-array name="opc_modelos">
+        <item>Seleccione una opción</item>
+        <item>Logan</item>
+        <item>Sandero</item>
+        <item>Duster</item>
+        <item>Onix</item>
+        <item>Tracker</item>
+        <item>Corolla</item>
+        <item>Civic</item>
+        <item>Sentra</item>
+        <item>Rio</item>
+        <item>Accent</item>
+        <item>Golf</item>
+        <item>CX-5</item>
+        <item>Fiesta</item>
+    </string-array>
+</resources>
