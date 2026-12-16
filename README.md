@@ -102,11 +102,6 @@ Este proyecto es una base didáctica, no un sistema de gestión vehicular de pro
 
 Las sugerencias y mejoras son bienvenidas mediante **Issues** o **Pull Requests**. Para cambios grandes, abre primero un Issue describiendo la propuesta.
 
-## 📄 Licencia
-
-No se ha definido una licencia de distribución. Consulta con el autor antes de reutilizar, modificar o redistribuir el código fuera de los usos permitidos por GitHub.
-
----
 
 Hecho con ☕, Java y Android Studio.
 
